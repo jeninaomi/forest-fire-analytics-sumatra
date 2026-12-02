@@ -89,7 +89,7 @@ The results were visualized using Google Looker Studio through three interactive
 2. Factors & Vulnerability – Analysis of factors associated with regional vulnerability.
 3. Response Priorities – Identification of areas requiring greater attention.
 
-[View Interactive Dashboard](https://its.id/m/DQ2600112_cobacoba_LinkDashboard)
+[View Interactive Dashboard](https://datastudio.google.com/s/nqIB9LrKOZ4)
 
 ## Project Files
 
